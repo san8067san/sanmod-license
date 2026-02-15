@@ -1,0 +1,12 @@
+{
+  "TEST-KEY-001": {
+    "status": "active",
+    "expire": "2026-12-31",
+    "max_devices": 1
+  },
+  "TEST-KEY-002": {
+    "status": "banned",
+    "expire": "2026-12-31",
+    "max_devices": 1
+  }
+}
